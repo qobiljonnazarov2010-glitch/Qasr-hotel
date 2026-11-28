@@ -1,0 +1,6 @@
+{
+  "name": "Qasr Hotel Kokand",
+  "description": "Official web experience for Qasr Hotel in Kokand, Uzbekistan — room reservations, interactive booking, maps, and 18-language hospitality concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
